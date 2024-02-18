@@ -21,7 +21,7 @@ Went into the documentation, created a new configuration file called sample.json
     ```
 3. Run the following instruction:
    ```bash
-   $ bin/champsim --warmup_instructions 2000000 --simulation_instructions 5000000 600.perlbench_s-210B.champsimtrace.x
+   $ bin/champsim --warmup_instructions 2000000 --simulation_instructions 5000000 /Users/DHRUVA/Desktop/600.perlbench_s-210B.champsimtrace-1.xz
    ```
 (Keeping everything else constant.
 ## Results Obtained:
@@ -31,6 +31,7 @@ For original config:
 
 ### versus
 ### The given scenario:
-<img width="1123" alt="Screenshot 2024-02-16 at 9 04 22 PM" src="https://github.com/FeynmanLogic/PlayingwithChampSim/assets/112418441/2dcbe592-
+<img width="1139" alt="Screenshot 2024-02-18 at 11 39 37 AM" src="https://github.com/FeynmanLogic/ChampSimExperiments/assets/112418441/a515e9a6-115d-4096-95a6-355e9d88b7a5">
+
 
 There is an additional increase of 5 seconds in simulation time! Probable reasons: This may be due to the additional time needed in translation and replacement.
