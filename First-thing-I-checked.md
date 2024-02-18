@@ -35,3 +35,8 @@ For original config:
 
 
 There is an additional increase of 5 seconds in simulation time! Probable reasons: This may be due to the additional time needed in translation and replacement.
+
+<img width="1139" alt="Screenshot 2024-02-18 at 11 39 37 AM" src="https://github.com/FeynmanLogic/ChampSimExperiments/assets/112418441/c28c8b1a-e9a3-4ad5-a99c-ca9d90d63fef">
+Changed the size of bimodal branch predictor to 4096. 
+
+
